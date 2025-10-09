@@ -65,7 +65,7 @@ const neondb_url= process.env.DATABASE_URL
 // The fourth argument is an options object.
 const sequelize = new Sequelize(neondb_url, {
   // `host: host` specifies the database server's address.
-  host: host,
+
   // `dialect: "postgres"` tells Sequelize which type of database you are connecting to.
   // In this case, it's PostgreSQL. Other options include 'mysql', 'sqlite', etc.
   dialect: "postgres",
